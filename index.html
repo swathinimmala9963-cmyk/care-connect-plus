@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Care Connect+ — Login</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="auth-wrap">
+    <div class="auth-card">
+      <img src="https://i.imgur.com/6YVZs2K.png" class="logo-lg" alt="Care Connect+">
+      <h1>Care Connect+</h1>
+      <p class="muted">Sign in to find hospitals near you — voice search & instant bookings</p>
+
+      <div id="authArea">
+        <!-- Tabs -->
+        <div class="tabs">
+          <button id="tabLogin" class="tab active">Login</button>
+          <button id="tabSignup" class="tab">Sign Up</button>
+        </div>
+
+        <!-- Login Form -->
+        <form id="loginForm" class="auth-form">
+          <input id="loginEmail" type="email" placeholder="Email" required>
+          <input id="loginPass" type="password" placeholder="Password" required>
+          <button id="loginBtn" class="primary">Login</button>
+          <div class="small-muted">or</div>
+          <button id="googleLogin" type="button" class="ghost">Continue with Google</button>
+        </form>
+
+        <!-- Signup Form -->
+        <form id="signupForm" class="auth-form hidden">
+          <input id="signupName" placeholder="Full Name" required>
+          <input id="signupPhone" placeholder="Phone (10 digits)" pattern="[0-9]{10}" required>
+          <input id="signupEmail" type="email" placeholder="Email" required>
+          <input id="signupPass" type="password" placeholder="Password (6+ chars)" minlength="6" required>
+          <button id="signupBtn" class="primary">Create Account</button>
+          <div class="small-muted">or</div>
+          <button id="googleSignup" type="button" class="ghost">Continue with Google</button>
+        </form>
+      </div>
+
+      <div id="authMsg" class="muted small"></div>
+      <div class="footer-note">Built by Swathi • Hackathon Demo</div>
+    </div>
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+
+  <script src="auth.js"></script>
+</body>
+</html>
